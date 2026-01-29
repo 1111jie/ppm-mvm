@@ -1,0 +1,22 @@
+def heuristics_v1(distance_matrix: np.ndarray) -> np.ndarray:
+    return 1 / distance_matrix
+def heuristics_v1(positions):
+    """
+    Simple heuristic for RST using inverse Manhattan distance.
+    Args:
+        positions: np.ndarray of shape (n_nodes, 2), integer coordinates of terminals.
+    Returns:
+        heuristic_matrix: np.ndarray of shape (n_nodes, n_nodes), heuristic values.
+    """
+    n_nodes = positions.shape[0]
+    heuristic_matrix = np.zeros((n_nodes, n_nodes))
+
+    # Calculate inverse Manhattan distance between all pairs
+    for i in range(n_nodes):
+        for j in range(n_nodes):
+            if i != j:
+                pos1, pos2 = positions[i], positions[j]
+                dist = abs(pos1[0] - pos2[0]) + abs(pos1[1] - pos2[1])  # Manhattan distance
+                heuristic_matrix[i, j] = 1 / (dist + 1e-9)  # Inverse distance
+
+    return heuristic_matrix

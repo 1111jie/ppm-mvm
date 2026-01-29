@@ -1,0 +1,49 @@
+defaults:
+  - _self_
+  - problem: tsp_aco
+  - override hydra/output: local
+
+hydra:
+  job:
+    chdir: True
+
+# The chosen algorithm
+algorithm: arevo # other options are "eoh", "ael"; some problems may not support "ael"
+
+# LLM parameters
+model: gpt-4o-mini # LLM model (other options include gpt-4-turbo-preview; GLM-3-Turbo, GLM-4; llama3-70b and others supported by llama api, see https://docs.llama-api.com/quickstart)
+temperature: 1  # temperature for chat completion
+
+# Main GA loop parameters
+max_fe: 15 # maximum number of function evaluations
+analyst_models : [gpt-4o, deepseek-v3, glm-4-air] # The models for thinking about optimization directions
+judge_models : [gpt-4o, deepseek-v3, glm-4-air] # Voting models
+integrator_model : gpt-3.5-turbo  #integrator model
+pop_size: 2 # population size for GA
+init_pop_size: 6 # initial population size for GA
+mutation_rate: 0.5 # mutation rate for GA
+timeout: 1000 # timeout for evaluation of a single heuristic
+diversify_init_pop: True # whether to diversify the initial population
+
+#Sub_populations
+num_subpops : 3
+info_exchange_interval : 2
+migration_rate : 0.2
+migration_move : both
+
+#Voting
+voting_interval : 3
+
+c1 : 100  # Set appropriate value
+c2 : 0.6  # Set appropriate value
+c3 : 0.30  # Set appropriate value
+
+learning_factor : 0.9   # set Constant Gain Adaptive Mutation Rate 的学习因子  0.9
+CDA_mutation_rate : 1   #initial mutation rate size for Constant Gain Adaptive Mutation Rate
+
+init_LD_mutation_rate : 1  #initial mutation rate  for Linear Decay Mutation Rate
+LD_decay_factor : 0.010      #set Linear Decay Mutation Rate 的衰减因子  0.18
+
+init_ED_mutation_rate : 1  #initial mutation rate  for Exponential Decay Mutation Rate
+ED_decay_factor: 0.06         #Exponential Decay Mutation Rate 的衰减因子
+

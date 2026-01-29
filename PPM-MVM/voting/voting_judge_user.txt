@@ -1,0 +1,23 @@
+Problem: {problem_desc}
+
+Current Population Status:
+{population_status}
+
+Integrated Optimization Strategies to Evaluate:
+
+{strategies}
+
+Please evaluate each strategy on four dimensions (1-5 scale):
+
+Format your response as:
+Strategy 1: [Name]
+Effectiveness: [1-5] - [brief justification]
+Innovation: [1-5] - [brief justification]
+Feasibility: [1-5] - [brief justification]
+Coherence: [1-5] - [brief justification]
+Overall Rating: [average] - [overall assessment]
+
+[Repeat for each strategy]
+
+Recommended Strategy: [Strategy name with highest potential]
+Justification: [Why this strategy is most promising]

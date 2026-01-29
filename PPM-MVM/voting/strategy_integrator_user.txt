@@ -1,0 +1,22 @@
+Problem: {problem_desc}
+
+Population Summary:
+{population_summary}
+
+Multiple analysts have examined the algorithm population and proposed the following optimization directions:
+{analyst_proposals}
+
+Please synthesize these into 2-3 integrated optimization strategies that combine the best insights from all analysts.
+
+Format your response as:
+Integrated Strategy 1: [Name]
+Synthesis: [How this combines insights from multiple analysts]
+Implementation: [Specific guidance for the evolutionary process]
+Rationale: [Why this integrated approach is optimal]
+
+Integrated Strategy 2: [Name]
+Synthesis: [How this combines insights from multiple analysts]
+Implementation: [Specific guidance for the evolutionary process]
+Rationale: [Why this integrated approach is optimal]
+
+[Strategy 3 if applicable]

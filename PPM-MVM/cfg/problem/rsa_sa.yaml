@@ -1,0 +1,10 @@
+# ./cfg/problem/rsa_sa.yaml
+name: rsa_sa
+init_pop_size: 4
+pop_size: 4
+max_fe: 20
+timeout: 20
+description: Solve the Rectilinear Steiner Arborescence problem using Simulated Annealing.
+func_name: simulated_annealing_rectilinear
+obj_type: min
+problem_type: white_box

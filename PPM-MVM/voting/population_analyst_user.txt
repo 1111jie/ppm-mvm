@@ -1,0 +1,25 @@
+Problem: {problem_desc}
+Function to optimize: {func_name}
+
+Population Overview:
+- Total population: {total_population}
+- Valid algorithms: {valid_count}
+- Overall performance range: {performance_range}
+- Best performance: {best_performance}
+- Worst performance: {worst_performance}
+- Average performance: {average_performance}
+
+{tier_algorithms}
+
+Based on analyzing these algorithm implementations across different performance tiers, please suggest 1-2 strategic optimization directions for the ENTIRE next generation.
+
+Format your response as:
+Direction 1: [Strategic Direction Name]
+Code Analysis: [What you observed from the code patterns across tiers]
+Strategic Insight: [Why this direction is important based on the code analysis]
+Implementation Guidance: [How this should guide the next generation]
+
+Direction 2: [Strategic Direction Name] (if applicable)
+Code Analysis: [What you observed from the code patterns across tiers]
+Strategic Insight: [Why this direction is important based on the code analysis]
+Implementation Guidance: [How this should guide the next generation]
